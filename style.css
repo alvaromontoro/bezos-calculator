@@ -171,6 +171,13 @@ footer {
   right: 0.5rem;
   bottom: 0.5rem;
   font-size: 0.875rem;
+
+  color: #939393;
+  width: calc(100% - 1rem);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  text-align: left;
 }
 
 a {
@@ -302,4 +309,8 @@ button#language {
 
 .light-mode button .in-dark-mode {
   display: none;
+}
+
+.light-mode footer {
+  color: 888;
 }
