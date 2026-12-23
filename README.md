@@ -32,3 +32,9 @@ These are the amounts displayed in the bubbles, including links with sources:
 - $7,000,000: Annual income of the US top 0.01%. ([Chicago Booth Review](https://review.chicagobooth.edu/economics/2017/article/never-mind-1-percent-lets-talk-about-001-percent))
 - $69,346,250: Cost of the most expensive NFT. ([Christies](https://onlineonly.christies.com/s/beeple-first-5000-days/beeple-b-1981-1/112924))
 - $81,000,000: Price of a seat to space. ([Fox Business](https://www.foxbusiness.com/money/space-travel-what-it-costs-to-leave-earth))
+
+## Disclaimer
+
+Bezos' Calculator is an independent, satirical project about Jeff Bezos and his wealth. It is not affiliated with, authorized by, sponsored by, or endorsed by Jeff Bezos, Amazon, or any company associated with them.
+
+All calculations are estimates provided for informational and entertainment purposes only.
